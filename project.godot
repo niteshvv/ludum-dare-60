@@ -30,6 +30,10 @@ Break="*uid://dyov6kr1dmhy4"
 Collect="*uid://dxtg486pv5p6i"
 MainMenuMusic="*uid://cxtkahbf4lxst"
 
+[display]
+
+window/stretch/mode="viewport"
+
 [global_group]
 
 Vehicles=""
